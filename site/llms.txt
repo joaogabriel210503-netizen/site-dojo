@@ -1,0 +1,20 @@
+# Dojô Cardoso
+
+> Academia de artes marciais no Parque Getúlio Vargas, em Feira de Santana (BA). Ensina Jiu-Jitsu adulto e infantil, No-Gi, Muay Thai e Preparação Física / Funcional. A primeira aula é grátis e o agendamento é feito pelo WhatsApp.
+
+O site tem uma página só. Os links abaixo levam a cada seção dela.
+
+## Seções do site
+
+- [Modalidades](https://site-dojo.joaogabriel210503.workers.dev/#modalidades): Jiu-Jitsu adulto (turma masculina e turma só para mulheres), Jiu-Jitsu infantil de 4 a 12 anos, No-Gi (Jiu-Jitsu sem kimono), Muay Thai e Preparação Física / Funcional.
+- [Horários e mensalidades](https://site-dojo.joaogabriel210503.workers.dev/#horarios): turmas de cada modalidade por dia da semana e valores das mensalidades.
+- [Agendar aula grátis](https://site-dojo.joaogabriel210503.workers.dev/#aula): a pessoa escolhe a modalidade, o dia e o horário e envia o pedido pelo WhatsApp. Aceita Gympass (Wellhub), a partir do plano Silver, e TotalPass, a partir do plano TP2+.
+- [Professores](https://site-dojo.joaogabriel210503.workers.dev/#professores): quem ensina Jiu-Jitsu.
+- [Perguntas frequentes](https://site-dojo.joaogabriel210503.workers.dev/#duvidas): o que levar na primeira aula, kimono, idade mínima e recomendações para o treino.
+- [Onde estamos](https://site-dojo.joaogabriel210503.workers.dev/#onde): endereço e mapa.
+
+## Contato
+
+- [WhatsApp (75) 99863-5860](https://wa.me/5575998635860): agendamento e dúvidas.
+- [Instagram @dojocardoso](https://www.instagram.com/dojocardoso/)
+- [Google Maps](https://www.google.com/maps?cid=15379071920921922178): R. Jovina da Paixão, 191 - Parque Getúlio Vargas, Feira de Santana - BA, 44076-666.
