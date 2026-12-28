@@ -1,0 +1,13 @@
+# Fica no repositório, mas não vai ao ar.
+# Ferramenta e testes:
+ferramentas/
+testes/
+# Fontes legíveis (as páginas carregam os .min gerados por ferramentas/compactar.mjs):
+css/estilos.css
+js/site.js
+js/agenda.js
+js/efeitos.js
+js/utm.js
+js/sol3d.js
+# Só guarda o lugar das fotos reais:
+img/fotos/.gitkeep

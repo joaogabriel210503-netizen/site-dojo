@@ -1,0 +1,21 @@
+# Cache dos arquivos estáticos (formato _headers da Cloudflare).
+# Os nomes não têm hash e as fotos reais vão ser trocadas no mesmo caminho (img/fotos/),
+# então nada de "immutable" nem de um ano. O HTML fica com o padrão da Cloudflare (sempre revalida).
+# CSS e JS: 1 hora; o index.html e a 404.html ainda apontam para eles com ?v=<hash> (ferramentas/compactar.mjs),
+# então uma versão nova chega na hora mesmo com o cache.
+
+# Imagens, inclusive img/fotos/: 7 dias.
+/img/*
+  Cache-Control: public, max-age=604800
+
+/favicon.ico
+  Cache-Control: public, max-age=604800
+
+/apple-touch-icon.png
+  Cache-Control: public, max-age=604800
+
+/css/*
+  Cache-Control: public, max-age=3600
+
+/js/*
+  Cache-Control: public, max-age=3600
